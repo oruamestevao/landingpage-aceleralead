@@ -27,3 +27,7 @@ Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf691
 **Última evidência de produção localizada.** Nenhuma registrada no repositório.
 
 **Pendência prioritária.** Confirmar no ar que o site publicado corresponde ao commit `1eb7c90` e que os botões levam ao formulário com os parâmetros de campanha preservados (enviar um teste a partir de um link com UTMs e conferir a origem no CRM). Registrar aqui a data e o resultado.
+
+## Parceria Hostinger
+
+Os selos oficiais em SVG no início e no rodapé levam a `#hostinger`. A seção explica domínio, hospedagem e VPS, identifica a indicação comercial e oferece cópia do cupom. O destino do link enviado e o cupom coincidem em `ORUESTEVAO20`, embora o texto visível do link enviado indique outro código. Mantivemos o destino original. Confirmar a atribuição da indicação e os planos elegíveis na Hostinger. Após a publicação, verificar a seção em `https://aceleralead.com/#hostinger`.

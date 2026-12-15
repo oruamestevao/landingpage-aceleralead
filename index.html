@@ -278,6 +278,26 @@
   .cta p{color:rgba(255,255,255,.78);font-size:17.5px;margin:16px 0 30px}
   .cta .micro-cta{margin-top:16px;font-size:13.5px;color:rgba(255,255,255,.6)}
 
+  /* ===== Hostinger Partner ===== */
+  .partner-link{display:inline-flex;align-items:center;gap:14px;margin-top:20px;color:#5035b5;font-size:14px;font-weight:600}
+  .partner-link:hover{text-decoration:underline}
+  .partner-link img{display:block}
+  #hostinger{scroll-margin-top:96px}
+  .partner-panel{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:36px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,48px);color:var(--ink-2)}
+  .partner-panel .eyebrow{color:#5035b5}
+  .partner-panel h2{font-size:clamp(30px,3.2vw,42px);margin-bottom:16px}
+  .partner-panel ul{list-style:none;margin-top:18px;display:grid;gap:8px}
+  .partner-panel li{padding-left:24px;position:relative}
+  .partner-panel li::before{content:"✓";position:absolute;left:0;color:#5035b5;font-weight:bold}
+  .partner-panel strong{color:var(--ink)}
+  .partner-offer{padding:clamp(16px,2.4vw,30px);border-radius:16px;background:#f4f1ff;text-align:center}
+  .partner-offer code{display:block;font-size:clamp(20px,2vw,26px);font-weight:bold;color:var(--ink);user-select:all}
+  .partner-offer button{background:none;border:0;color:#5035b5;font:inherit;font-size:14px;font-weight:600;text-decoration:underline;cursor:pointer;padding:8px}
+  .partner-offer .btn{display:flex;background:#5636c9;color:white;margin:12px 0;padding:14px}
+  .partner-offer .btn:hover{background:#40249e}
+  .partner-offer small{display:block;line-height:1.5}
+  @media(max-width:820px){.partner-panel{grid-template-columns:1fr;gap:24px}}
+
   /* ===== footer ===== */
   footer{padding:60px 0 36px}
   .foot-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:34px}
@@ -709,6 +729,7 @@
         <a href="#planos-trafego" class="btn btn-soft">Quero só o tráfego pago</a>
       </div>
       <p class="micro reveal d4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg> <span>Projeto de 90 dias com escopo fechado. <b>A verba de anúncio é sua</b> e vai direto para as plataformas.</span></p>
+      <a class="partner-link" href="#hostinger"><img src="/assets/brand/hostinger-partner.svg" width="128" height="48" alt="Hostinger Partner"> Ver benefícios ↓</a>
     </div>
 
     <!-- assinatura: a plataforma em cima, a conversa que ela gera embaixo -->
@@ -1454,6 +1475,28 @@
 </section>
 ===== FIM DAS SEÇÕES OCULTAS ===== -->
 
+<section class="wrap" id="hostinger" aria-labelledby="partner-title">
+  <div class="partner-panel">
+    <div>
+      <p class="eyebrow">Acelera Lead × Hostinger</p>
+      <h2 id="partner-title">Do domínio ao site no ar</h2>
+      <p>Usamos a Hostinger nos nossos projetos. Como Hostinger Partner, compartilhamos um cupom para você economizar em planos elegíveis.</p>
+      <ul>
+        <li><strong>Domínio próprio</strong> para divulgar sua marca com um endereço fácil de lembrar.</li>
+        <li><strong>Hospedagem</strong> para publicar seu site ou as páginas das suas campanhas.</li>
+        <li><strong>VPS</strong> para rodar aplicações e automações com controle sobre o servidor.</li>
+      </ul>
+    </div>
+    <div class="partner-offer">
+      <p>Cupom de indicação</p>
+      <code id="partner-code">ORUESTEVAO20</code>
+      <button type="button" id="partner-copy" aria-live="polite" hidden>Copiar cupom</button>
+      <a class="btn" href="https://www.hostinger.com/br?REFERRALCODE=ORUESTEVAO20" target="_blank" rel="sponsored noopener">Ver planos na Hostinger <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+      <small>Confira se o desconto aparece antes de pagar. A Acelera Lead pode receber uma comissão pela indicação.</small>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
   <div class="wrap">
@@ -1462,6 +1505,7 @@
         <img src="/assets/brand/wordmark.webp" alt="Acelera Lead">
         <p>Consultoria de Marketing e Vendas + Tráfego Pago, com plataforma própria de Inteligência Artificial. Estratégia, anúncio e comercial no mesmo projeto.</p>
       </div>
+      <a class="partner-link" aria-label="Ver benefícios da parceria com a Hostinger" href="#hostinger"><img src="/assets/brand/hostinger-partner.svg" width="128" height="48" alt="Hostinger Partner"></a>
       <div class="foot-cols">
         <div class="foot-col"><h4>Consultoria</h4><a href="#como-funciona">Como funciona</a><a href="#consultoria">Consultoria</a><a href="#cases">Cases</a><a href="#planos">Planos</a></div>
         <div class="foot-col"><h4>Empresa</h4><a href="#plataforma">Plataforma de IA</a><a href="#faq">Dúvidas</a><a href="#" data-modal-open data-keep-modal data-plano-slug="contato" data-plano="Contato">Contato</a></div>
@@ -1524,6 +1568,24 @@
 <script>
   const header=document.getElementById('header');
   addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>20));
+
+  const copyCoupon=document.getElementById('partner-copy');
+  if(navigator.clipboard?.writeText){
+    copyCoupon.hidden=false;
+    let resetLabel;
+    copyCoupon.addEventListener('click',async()=>{
+      const code=document.getElementById('partner-code');
+      try{
+        await navigator.clipboard.writeText(code.textContent);
+        copyCoupon.textContent='Cupom copiado!';
+      }catch{
+        window.getSelection().selectAllChildren(code);
+        copyCoupon.textContent='Copie o código selecionado';
+      }
+      clearTimeout(resetLabel);
+      resetLabel=setTimeout(()=>copyCoupon.textContent='Copiar cupom',3500);
+    });
+  }
 
   // ===== menu mobile =====
   (function(){
