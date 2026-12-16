@@ -1,0 +1,9 @@
+# Acelera Lead: endereço oficial é https://aceleralead.com (sem www).
+# Redireciona www.aceleralead.com para o domínio sem www, mantendo o caminho,
+# para o Google não tratar os dois endereços como páginas duplicadas.
+# A condição de host não afeta o subdomínio responda.aceleralead.com.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.aceleralead\.com$ [NC]
+RewriteRule ^(.*)$ https://aceleralead.com/$1 [R=301,L]
+</IfModule>
