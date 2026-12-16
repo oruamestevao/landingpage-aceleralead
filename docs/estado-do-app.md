@@ -6,6 +6,8 @@ Site institucional da Acelera Lead (consultoria de marketing e vendas e tráfego
 
 ## Último marco
 
+Em 16/12/2026, a revisão chegou a [14c0be3](https://github.com/oruamestevao/landingpage-aceleralead/commit/14c0be36042c200f12e14e24921bbb76b2594113). A página integrou os selos, a seção da parceria Hostinger e a cópia do cupom. Falta confirmar a versão publicada. Verificar no site o destino dos dois selos, o texto copiado e a atribuição da indicação na Hostinger.
+
 Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf6912f9f482d620a71a4ee3`, de 18/11/2026 às 13h40 em Brasília: levou os diagnósticos para o formulário e passou a preservar a origem das campanhas. Não havia PRs abertos. [Commit examinado](https://github.com/oruamestevao/landingpage-aceleralead/commit/1eb7c90561f87e32cf6912f9f482d620a71a4ee3)
 
 ## O que já está integrado
