@@ -18,7 +18,7 @@ Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf691
 ## Integrações e produção
 
 - O site responde pela CDN da Hostinger (cabeçalho `server: hcdn`). Em 16/12/2026 o HTML publicado era idêntico ao `index.html` da `main` (commit `14c0be3`), ou seja, a publicação acompanha a `main`. O arquivo `CNAME` é herança do GitHub Pages.
-- `www.aceleralead.com` também responde 200 (sem redirecionar). A tag `canonical` aponta para `https://aceleralead.com/`. Pendente: configurar na Hostinger o redirecionamento 301 de `www` para o domínio sem `www`.
+- `www.aceleralead.com` também responde 200 (sem redirecionar). A tag `canonical` aponta para `https://aceleralead.com/`. O redirecionamento 301 de `www` para o domínio sem `www` fica no `.htaccess` do repositório. A API de redirecionamentos da Hostinger não aceita o `www` como origem, e um arquivo criado direto no servidor poderia travar a publicação via Git.
 
 ## Decisões atuais
 
