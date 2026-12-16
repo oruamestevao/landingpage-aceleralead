@@ -18,7 +18,7 @@ Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf691
 ## Integrações e produção
 
 - O site responde pela CDN da Hostinger (cabeçalho `server: hcdn`). Em 16/12/2026 o HTML publicado era idêntico ao `index.html` da `main` (commit `14c0be3`), ou seja, a publicação acompanha a `main`. O arquivo `CNAME` é herança do GitHub Pages.
-- `www.aceleralead.com` também responde 200 (sem redirecionar). A tag `canonical` aponta para `https://aceleralead.com/`. O redirecionamento 301 de `www` para o domínio sem `www` fica no `.htaccess` do repositório. A API de redirecionamentos da Hostinger não aceita o `www` como origem, e um arquivo criado direto no servidor poderia travar a publicação via Git.
+- A tag `canonical` aponta para `https://aceleralead.com/`. Desde 16/12/2026, `www.aceleralead.com` redireciona com 301 para o domínio sem `www` (confirmado no ar). O redirecionamento 301 de `www` para o domínio sem `www` fica no `.htaccess` do repositório. A API de redirecionamentos da Hostinger não aceita o `www` como origem, e um arquivo criado direto no servidor poderia travar a publicação via Git.
 
 ## Decisões atuais
 
@@ -43,4 +43,6 @@ Implementado em 16/12/2026:
 - No `<head>`: `canonical`, meta `robots` com prévia de imagem grande e dados estruturados JSON-LD (`ProfessionalService`, `Person`, `Service` da consultoria, `SoftwareApplication` com os planos Basic/Standard/Premium, `WebSite`, `WebPage` e `FAQPage`). **Ao mudar preço, plano ou FAQ na página, mudar também no JSON-LD.**
 - Itens que estão nas seções ocultas (Mentoria ACL, números de resultado, "três passos") ficaram fora dos dados estruturados e do `llms.txt` de propósito.
 
-O domínio já está verificado no Google Search Console por registro TXT no DNS. Pendências fora do repositório: enviar o sitemap no Search Console, importar o site no Bing Webmaster Tools, criar o Perfil da Empresa no Google e acrescentar o LinkedIn ao `sameAs` do JSON-LD quando o endereço for confirmado (os Instagrams `@aceleralead` e `@oruamestevao` já estão lá). Atendimento: Brasil todo, online.
+- **IndexNow**: o arquivo `495a6ce666d2ab8312e47f98d28356c7.txt` na raiz é a chave do IndexNow. Ela é pública por definição do protocolo: o arquivo precisa ficar acessível para o Bing confirmar a posse do site. O workflow `.github/workflows/indexnow.yml` roda a cada push na `main` que mexe em conteúdo publicado: espera a Hostinger publicar e envia as URLs do `sitemap.xml` para `api.indexnow.org` (Bing, Yandex, Naver e outros). Também dá para rodar à mão em Actions → IndexNow → Run workflow. **Não apagar nem renomear o arquivo da chave.** Ao criar páginas novas, incluí-las no `sitemap.xml` para que sejam enviadas.
+
+O domínio está verificado no Google Search Console por registro TXT no DNS. O sitemap foi enviado e a indexação da página inicial foi solicitada em 16/12/2026. O site foi importado no Bing Webmaster Tools na mesma data. Pendências fora do repositório: criar o Perfil da Empresa no Google e acrescentar o LinkedIn ao `sameAs` do JSON-LD quando o endereço for confirmado (os Instagrams `@aceleralead` e `@oruamestevao` já estão lá). Atendimento: Brasil todo, online.
