@@ -17,7 +17,8 @@ Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf691
 
 ## Integrações e produção
 
-- O arquivo `CNAME` aponta para `aceleralead.com`, o que indica publicação pelo GitHub Pages a partir da `main`. A configuração do Pages e a data da última publicação não puderam ser lidas pela API: a confirmar.
+- O site responde pela CDN da Hostinger (cabeçalho `server: hcdn`). Em 16/12/2026 o HTML publicado era idêntico ao `index.html` da `main` (commit `14c0be3`), ou seja, a publicação acompanha a `main`. O arquivo `CNAME` é herança do GitHub Pages.
+- `www.aceleralead.com` também responde 200 (sem redirecionar). A tag `canonical` aponta para `https://aceleralead.com/`. Pendente: configurar na Hostinger o redirecionamento 301 de `www` para o domínio sem `www`.
 
 ## Decisões atuais
 
@@ -31,3 +32,15 @@ Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf691
 ## Parceria Hostinger
 
 Os selos oficiais em SVG no início e no rodapé levam a `#hostinger`. A seção explica domínio, hospedagem e VPS, identifica a indicação comercial e oferece cópia do cupom. O destino do link enviado e o cupom coincidem em `ORUESTEVAO20`, embora o texto visível do link enviado indique outro código. Mantivemos o destino original. Confirmar a atribuição da indicação e os planos elegíveis na Hostinger. Após a publicação, verificar a seção em `https://aceleralead.com/#hostinger`.
+
+## SEO e busca por IA (GEO)
+
+Implementado em 16/12/2026:
+
+- `robots.txt` liberando todos os robôs, inclusive os de IA (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended), e apontando o sitemap.
+- `sitemap.xml` com a página inicial. Atualizar o `lastmod` quando o conteúdo mudar.
+- `llms.txt`: resumo factual do negócio, dos serviços e dos preços para assistentes de IA. **Manter em sincronia com os preços e serviços do `index.html`.**
+- No `<head>`: `canonical`, meta `robots` com prévia de imagem grande e dados estruturados JSON-LD (`ProfessionalService`, `Person`, `Service` da consultoria, `SoftwareApplication` com os planos Basic/Standard/Premium, `WebSite`, `WebPage` e `FAQPage`). **Ao mudar preço, plano ou FAQ na página, mudar também no JSON-LD.**
+- Itens que estão nas seções ocultas (Mentoria ACL, números de resultado, "três passos") ficaram fora dos dados estruturados e do `llms.txt` de propósito.
+
+O domínio já está verificado no Google Search Console por registro TXT no DNS. Pendências fora do repositório: enviar o sitemap no Search Console, importar o site no Bing Webmaster Tools, criar o Perfil da Empresa no Google e acrescentar o LinkedIn ao `sameAs` do JSON-LD quando o endereço for confirmado (os Instagrams `@aceleralead` e `@oruamestevao` já estão lá). Atendimento: Brasil todo, online.
