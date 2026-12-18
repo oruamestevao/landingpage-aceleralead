@@ -4,6 +4,10 @@ Site institucional da Acelera Lead (consultoria de marketing e vendas e tráfego
 
 > Este repositório é **público**. Não registre aqui dados de clientes, valores negociados, chaves ou qualquer informação interna.
 
+## Aparência
+
+O site abre no modo claro. O botão de sol ou lua no cabeçalho alterna entre claro e escuro, inclusive no celular. O formulário externo Responda continua com a aparência própria. O navegador salva a escolha em `acelera-theme` no armazenamento local de cada domínio. Site e app mantêm preferências independentes. Após a publicação, conferir a troca e a persistência em dispositivos reais.
+
 ## Último marco
 
 Em 16/12/2026, a revisão chegou a [14c0be3](https://github.com/oruamestevao/landingpage-aceleralead/commit/14c0be36042c200f12e14e24921bbb76b2594113). A página integrou os selos, a seção da parceria Hostinger e a cópia do cupom. Falta confirmar a versão publicada. Verificar no site o destino dos dois selos, o texto copiado e a atribuição da indicação na Hostinger.

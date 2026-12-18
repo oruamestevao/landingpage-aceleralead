@@ -6,6 +6,13 @@
 <title>Acelera Lead | Consultoria de Marketing e Vendas + Tráfego Pago com IA</title>
 <meta name="description" content="Já contratou agência, gestor de tráfego e vendedor e as vendas não vieram? Em 90 dias estruturamos sua estratégia digital, seu tráfego pago e seu comercial. Sem agência, com método.">
 <meta name="theme-color" content="#0078F0">
+<script>
+  function applyTheme(dark){
+    document.documentElement.classList.toggle('night',dark);
+    document.querySelector('meta[name="theme-color"]').content=dark?'#0C1222':'#0078F0';
+  }
+  try { applyTheme(localStorage.getItem('acelera-theme')==='dark'); } catch {}
+</script>
 <!-- Favicon: bússola Acelera Lead -->
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -325,6 +332,36 @@
     --display:'Fraunces',Georgia,serif;
     --body:'Instrument Sans',system-ui,sans-serif;
   }
+  html.night{
+    color-scheme:dark;
+    --paper:#0C1222;
+    --paper-2:#101B2E;
+    --card:#18253A;
+    --ink:#E8EFF8;
+    --ink-2:#B5C3D7;
+    --line:rgba(183,205,238,.18);
+    --primary:#69B2FF;
+    --primary-deep:#91C7FF;
+    --primary-soft:rgba(76,157,255,.12);
+    --primary-brd:rgba(105,178,255,.35);
+    --wa-deep:#6BE0A3;
+    --shadow:0 18px 44px -22px rgba(0,0,0,.6);
+    --shadow-sm:0 6px 20px -12px rgba(0,0,0,.45);
+  }
+  .night header.scrolled{background:rgba(12,18,34,.94)}
+  .night .btn-primary,.night .plan-badge-hot,.night .plan-escala .pe-tag{background:#0966CA}
+  .night .btn-primary:hover{background:#0856AD}
+  .night .msg.in{background:#22334B}
+  .night .msg.out{background:#124335}
+  .night .msg .t{opacity:1}
+  .night .pr-meter i:not(.on){background:var(--line)}
+  .night .modal-close:hover{background:var(--paper-2)}
+  .night .field-err,.night .contract .no svg{color:#FF9999}
+  .night .logo-chip.light,.night .app-tile{background:#D5DFED}
+  .night .logo,.night .foot-brand img{filter:brightness(0) invert(.94)}
+  .night .partner-link,.night .partner-panel .eyebrow,.night .partner-panel li::before,.night .partner-offer button{color:#C1B1FF}
+  .night .partner-offer{background:#292348}
+  .night .partner-link img{background:#E4DFFF;border-radius:13px}
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
@@ -679,6 +716,10 @@
   }
 
   /* ===== menu mobile ===== */
+  .theme-toggle{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:12px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-sm);color:var(--ink);cursor:pointer}
+  .theme-toggle:hover{color:var(--primary-deep);border-color:var(--primary-brd)}
+  .theme-toggle .sun,.night .theme-toggle .moon{display:none}
+  .night .theme-toggle .sun{display:block}
   .nav-toggle{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;place-items:center;gap:4.5px;box-shadow:var(--shadow-sm);flex:none}
   .nav-toggle span{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .2s}
   .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
@@ -957,12 +998,12 @@
     .faq details p{padding:0 18px 20px}
     .hero h1{font-size:clamp(34px,9.4vw,46px)}
   }
-  @media(max-width:480px){
-    .nav{padding-left:16px;padding-right:16px;gap:10px}
-    .nav .logo{height:28px}
-    .nav .btn{padding:10px 13px;font-size:13.5px}
-    .btn .full{display:none}
-    .btn .short{display:inline}
+  @media(max-width:540px){
+    .nav{gap:7px;padding-inline:12px}
+    .nav .logo{height:auto;width:92px}
+    .nav .btn{padding:10px;font-size:13.5px}
+    .nav .full{display:none}
+    .nav .short{display:inline}
   }
   @media(prefers-reduced-motion:reduce){
     .acc-panel,.acc-go svg,.faq summary svg{transition:none}
@@ -983,12 +1024,39 @@
       <a href="#planos">Planos</a>
       <a href="#faq">Dúvidas</a>
     </nav>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro">
+      <svg class="moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 0 1 11.2 3 9 9 0 1 0 21 12.8Z"/></svg>
+      <svg class="sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></svg>
+    </button>
     <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
     <a href="https://responda.aceleralead.com/" data-placement="header" class="btn btn-primary" aria-label="Quero um diagnóstico"><span class="full">Quero um diagnóstico</span><span class="short">Diagnóstico</span></a>
   </div>
 </header>
+<script>
+  (()=>{
+    const button=document.getElementById('themeToggle');
+    function updateButton(){
+      const dark=document.documentElement.classList.contains('night');
+      button.setAttribute('aria-pressed',String(dark));
+      button.title=dark?'Ativar modo claro':'Ativar modo escuro';
+    }
+    updateButton();
+    button.addEventListener('click',()=>{
+      const dark=!document.documentElement.classList.contains('night');
+      applyTheme(dark);
+      updateButton();
+      try { localStorage.setItem('acelera-theme',dark?'dark':'light'); } catch {}
+    });
+    window.addEventListener('storage',event=>{
+      if(event.key==='acelera-theme'){
+        applyTheme(event.newValue==='dark');
+        updateButton();
+      }
+    });
+  })();
+</script>
 
 <!-- HERO -->
 <!-- Variações de headline para teste A/B ou anúncio (escopo §3):
