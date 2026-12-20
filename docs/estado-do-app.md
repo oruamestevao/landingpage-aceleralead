@@ -10,6 +10,10 @@ Sobre a base 5fb341d, a página passa a destacar agentes no WhatsApp, CRM e cria
 
 A seção `#sob-medida` apresenta agentes e software de IA com preço a combinar, separados dos planos de assinatura. O botão encaminha ao Responda com `data-placement="ia-sob-medida"`. Validar a origem após publicação.
 
+## Clientes e integrações
+
+O carrossel inclui Brisanet e 9.7 Barbearia. Em `#plataformas`, as colunas alternam a direção vertical e viram uma grade estática com movimento reduzido. As 18 marcas anteriores aparecem junto a WebBarber, Cash Barber, HubSpot, Pipedrive, RD Station e Kommo. Integrações sob medida dependem das permissões oferecidas por cada ferramenta. Conferir a origem `integracoes` no Responda após publicação.
+
 ## Aparência
 
 O site abre no modo claro. O botão de sol ou lua no cabeçalho alterna entre claro e escuro, inclusive no celular. O formulário externo Responda continua com a aparência própria. O navegador salva a escolha em `acelera-theme` no armazenamento local de cada domínio. Site e app mantêm preferências independentes. Após a publicação, conferir a troca e a persistência em dispositivos reais.
