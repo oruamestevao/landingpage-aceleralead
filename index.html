@@ -477,9 +477,8 @@
   .app-tile img{width:46px;height:46px;object-fit:contain;display:block}
   .wall:hover .track{animation-play-state:paused}
   .app-tile{color:#14253d;font-size:14px;line-height:1.12;font-weight:700;letter-spacing:-.03em;text-align:center}
-  .app-tile img.barber{width:90%;height:auto}
-  .app-tile:has(.barber){width:124px;max-width:30vw}
-  .wall-col:has(.barber) .app-tile{width:124px;max-width:30vw}
+  .app-tile img.appbarber{width:90%;height:auto}
+  .app-tile img.cash-barber{width:78%;height:auto;border-radius:18%}
   .wall-src{display:contents;list-style:none}
   .wall:not(.static) .wall-src{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;display:block}
   .wall.static{height:auto;max-width:920px;margin-inline:auto;flex-wrap:wrap;mask-image:none}
@@ -490,7 +489,6 @@
     .wall{gap:12px;margin-top:34px}
     .app-tile{width:64px;height:64px;margin-bottom:12px;border-radius:16px}
     .app-tile{font-size:11px}
-    .wall-col:has(.barber) .app-tile,.app-tile:has(.barber){width:110px}
     .app-tile img{width:36px;height:36px}
   }
 
@@ -1217,10 +1215,10 @@
   <div class="wall static" id="logoWall">
     <ul class="wall-src" aria-label="Ferramentas e canais">
       <li class="app-tile"><img src="/assets/logos-ads/meta.svg" alt="Meta Ads" loading="lazy"></li>
-      <li class="app-tile"><img class="barber" src="/assets/logos-ads/appbarber.png" alt="AppBarber" loading="lazy"></li>
+      <li class="app-tile"><img class="appbarber" src="/assets/logos-ads/appbarber.png" alt="AppBarber" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/instagram.svg" alt="Instagram" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/facebook.svg" alt="Facebook" loading="lazy"></li>
-      <li class="app-tile"><img class="barber" src="/assets/logos-ads/cash-barber.png" alt="Cash Barber" loading="lazy"></li>
+      <li class="app-tile"><img class="cash-barber" src="/assets/logos-ads/cash-barber-square.webp" alt="Cash Barber" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/google-ads.svg" alt="Google Ads" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/youtube.svg" alt="YouTube" loading="lazy"></li>
       <li class="app-tile"><span>HubSpot</span></li>
