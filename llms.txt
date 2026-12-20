@@ -15,7 +15,7 @@ O painel inclui monitoramento de números, tarefas e atendimentos, consumo de IA
 
 ## Integrações
 
-A Acelera Lead avalia integrações sob medida com CRMs e agendas, incluindo WebBarber e Cash Barber, conforme o plano e os acessos de cada ferramenta. Consulte https://aceleralead.com/#plataformas
+A Acelera Lead avalia integrações sob medida com CRMs e agendas, incluindo AppBarber e Cash Barber, conforme o plano e os acessos de cada ferramenta. Consulte https://aceleralead.com/#plataformas
 
 ## Serviços e projetos
 

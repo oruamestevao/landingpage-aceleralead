@@ -477,7 +477,9 @@
   .app-tile img{width:46px;height:46px;object-fit:contain;display:block}
   .wall:hover .track{animation-play-state:paused}
   .app-tile{color:#14253d;font-size:14px;line-height:1.12;font-weight:700;letter-spacing:-.03em;text-align:center}
-  .app-tile .barber{font-size:16px;letter-spacing:-.04em}
+  .app-tile img.barber{width:90%;height:auto}
+  .app-tile:has(.barber){width:124px;max-width:30vw}
+  .wall-col:has(.barber) .app-tile{width:124px;max-width:30vw}
   .wall-src{display:contents;list-style:none}
   .wall:not(.static) .wall-src{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;display:block}
   .wall.static{height:auto;max-width:920px;margin-inline:auto;flex-wrap:wrap;mask-image:none}
@@ -488,7 +490,7 @@
     .wall{gap:12px;margin-top:34px}
     .app-tile{width:64px;height:64px;margin-bottom:12px;border-radius:16px}
     .app-tile{font-size:11px}
-    .app-tile .barber{font-size:14px}
+    .wall-col:has(.barber) .app-tile,.app-tile:has(.barber){width:110px}
     .app-tile img{width:36px;height:36px}
   }
 
@@ -1210,15 +1212,15 @@
   <div class="wrap center">
     <div class="eyebrow reveal">Integrações</div>
     <h2 class="h2 center reveal" id="integracoes-titulo">Conecte as ferramentas <em>que você já usa.</em></h2>
-    <p class="lead center reveal">Sua equipe usa um CRM ou uma agenda como WebBarber ou Cash Barber? Desenvolvemos integrações sob medida para levar os pedidos do WhatsApp até o sistema da sua empresa.</p>
+    <p class="lead center reveal">Sua equipe usa um CRM ou uma agenda como AppBarber ou Cash Barber? Desenvolvemos integrações sob medida para levar os pedidos do WhatsApp até o sistema da sua empresa.</p>
   </div>
   <div class="wall static" id="logoWall">
     <ul class="wall-src" aria-label="Ferramentas e canais">
       <li class="app-tile"><img src="/assets/logos-ads/meta.svg" alt="Meta Ads" loading="lazy"></li>
-      <li class="app-tile"><span class="barber">Web<br>Barber</span></li>
+      <li class="app-tile"><img class="barber" src="/assets/logos-ads/appbarber.png" alt="AppBarber" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/instagram.svg" alt="Instagram" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/facebook.svg" alt="Facebook" loading="lazy"></li>
-      <li class="app-tile"><span class="barber">Cash<br>Barber</span></li>
+      <li class="app-tile"><img class="barber" src="/assets/logos-ads/cash-barber.png" alt="Cash Barber" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/google-ads.svg" alt="Google Ads" loading="lazy"></li>
       <li class="app-tile"><img src="/assets/logos-ads/youtube.svg" alt="YouTube" loading="lazy"></li>
       <li class="app-tile"><span>HubSpot</span></li>
@@ -1636,7 +1638,7 @@
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
     let previous = 0;
     function build(){
-      const columns = motion.matches ? 0 : Math.max(3, Math.min(6, Math.round(wall.clientWidth / 120)));
+      const columns = motion.matches ? 0 : Math.max(3, Math.min(6, Math.floor(wall.clientWidth / 120)));
       if (columns === previous) return;
       previous = columns;
       wall.querySelectorAll('.wall-col').forEach(col => col.remove());
