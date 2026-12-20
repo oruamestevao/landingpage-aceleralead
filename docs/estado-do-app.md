@@ -12,7 +12,7 @@ A seção `#sob-medida` apresenta agentes e software de IA com preço a combinar
 
 ## Clientes e integrações
 
-O carrossel aceita arraste horizontal com mouse ou toque. Ao arrastar uma coluna verticalmente, as vizinhas andam no sentido oposto. Soltar retoma a animação após uma pausa, respeitando o movimento reduzido. Os botões do Essencial e do Equipe usam azul claro nos cartões e no comparativo.
+O carrossel aceita arraste horizontal com mouse ou toque. Ao arrastar uma coluna verticalmente, as vizinhas andam no sentido oposto. Soltar retoma a animação após uma pausa, respeitando o movimento reduzido. O Essencial usa azul claro e o Equipe usa o azul padrão nos cartões e no comparativo.
 
 O carrossel inclui Brisanet e 9.7 Barbearia. Em `#plataformas`, as colunas alternam a direção vertical e viram uma grade estática com movimento reduzido. Todos os blocos são quadrados, inclusive os de AppBarber e Cash Barber. As 18 marcas anteriores aparecem junto a AppBarber, Cash Barber, HubSpot, Pipedrive, RD Station e Kommo. Integrações sob medida dependem das permissões oferecidas por cada ferramenta. Conferir a origem `integracoes` no Responda após publicação.
 
