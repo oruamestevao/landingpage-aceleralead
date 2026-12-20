@@ -1,45 +1,36 @@
-# Acelera Lead
+# Acelera Lead — O sistema operacional do seu negócio
 
-> A Acelera Lead é uma consultoria brasileira de Marketing e Vendas + Tráfego Pago com plataforma própria de Inteligência Artificial. Em 90 dias, estrutura a estratégia digital, o tráfego pago (Meta e Google) e o processo comercial de pequenas e médias empresas que vendem pelo WhatsApp. Atende o Brasil todo, online. Fundador: Oruam Estevão. Site: https://aceleralead.com
+Atenda pelo WhatsApp com a IA da Acelera, organize vendas no CRM e crie anúncios para Instagram e Facebook. Para quem vende produtos ou serviços.
 
-A ideia central: a maioria das empresas não tem um problema de anúncio, tem um problema de venda. O lead bom se perde em oferta mal montada, preço mal posicionado e atendimento sem processo. Por isso a Acelera Lead trabalha as três pontas no mesmo projeto: atrair, qualificar e vender. Funciona como um "Head de Marketing e Vendas as a Service", em vez de contratar agência, gestor de tráfego e consultor separados.
+## Plataforma
 
-## Para quem é
+- A partir do Equipe, escolha a oferta, o público e a região. Use o criador de campanhas e a biblioteca de anúncios para anunciar no Instagram e no Facebook.
+- Ensine à IA da Acelera seus produtos, serviços, preços e regras. Ela tira dúvidas no WhatsApp, faz perguntas e passa a conversa para uma pessoa quando necessário.
+- Nos planos Equipe e Premium, o agente consulta o CEP para preencher o endereço. No Premium, também pode verificar o CPF com autorização do cliente e créditos de consulta.
+- As conversas viram oportunidades no CRM. Veja o histórico, o responsável e a etapa da venda. Mova os cartões entre etapas. A partir do Equipe, personalize o funil e programe tarefas de retorno.
+- Em implantação. A IA vai retomar orçamentos com quem já iniciou uma conversa e interromper os lembretes assim que o cliente responder.
+- Compare investimento, conversas e vendas. Veja a origem dos contatos de formulários e anúncios, consulte relatórios Meta e acompanhe o desempenho do Instagram.
 
-- Empresas que já vendem e querem vender com previsibilidade (academias, varejo, lojas de celular, moda, clínicas, educação, games).
-- Negócios que vendem conversando pelo WhatsApp e recebem leads de Instagram e Facebook.
-- Quem já contratou agência ou gestor de tráfego e sentiu que pagou por "número bonito no relatório".
-- Não é para quem quer só "post bonito" e seguidor, para quem não tem ninguém para responder o WhatsApp, nem para quem procura resultado garantido.
+O painel inclui monitoramento de números, tarefas e atendimentos, consumo de IA, pagamentos, saldo de anúncios e análises conforme o acesso. Relatórios de TikTok Ads, agenda integrada e comparação de unidades estão em estudo.
 
-## Serviços e preços (valores em reais)
+## Serviços e projetos
 
-- **Consultoria de Marketing e Vendas + Tráfego (Programa Acelera 90)**: projeto de 90 dias com escopo fechado. 3x de R$ 5.000 sem juros (cartão ou boleto) ou R$ 12.000 à vista. A verba de anúncios não está inclusa e é paga direto às plataformas.
-  - Mês 1, diagnóstico e fundação: diagnóstico do funil, cliente oculto no WhatsApp, leitura de ticket médio, margem e custo por cliente, revisão de oferta e preço, plano de conteúdo, pixel/API de conversões e primeiras campanhas.
-  - Mês 2, tráfego e processo comercial: campanhas com filtros de qualificação, roteiro de atendimento para lead de internet, tempo de resposta e follow-up, funil/CRM organizado, treinamento do time.
-  - Mês 3, otimização e autonomia: otimização por venda real, rotina semanal por indicadores, playbook comercial documentado e plano dos próximos 90 dias.
-- **Plataforma Acelera Lead (tráfego pago com IA, sem consultoria)**: a IA cria, sobe e otimiza todos os dias campanhas de WhatsApp e de venda no Instagram e no Facebook, com integração oficial da Meta. 7 dias grátis, sem fidelidade, multa ou taxa de setup.
-  - Basic: R$ 297/mês, para até R$ 500/mês em anúncios.
-  - Standard: R$ 697/mês, para até R$ 1.000/mês em anúncios.
-  - Premium: R$ 899/mês, para R$ 1.000 a R$ 5.000/mês em anúncios.
-  - Escala: sob medida, para quem investe mais de R$ 5.000/mês em anúncios.
+Agentes e software de IA sob medida para operações específicas têm preço a combinar. A proposta separa implantação, integrações e suporte mensal. Orçamento em https://aceleralead.com/#sob-medida
 
-## Diferenciais
+A equipe oferece gestão de Meta Ads e Google Ads, consultoria e desenvolvimento de aplicativos e agentes personalizados. O Agendor da Barbearia 9.7 acompanha o intervalo entre visitas e confirma horários. O agente da Sat Telecom qualifica pedidos de planos de internet. Integração do Google Ads no painel e gestão do Perfil da Empresa no Google são planos futuros.
 
-- Estratégia, tráfego pago e processo comercial no mesmo projeto, com uma pessoa responsável pelo resultado das três pontas.
-- Otimização olhando venda, não só custo por lead.
-- Treinamento do time comercial para atender lead de internet (que é diferente do cliente de balcão).
-- A conta de anúncios e os dados ficam com o cliente. A verba nunca passa pela Acelera Lead.
-- A Acelera Lead não produz o conteúdo do cliente: ensina a produzir com estratégia, usando a IA da plataforma.
-- Não promete números: promete método, metas definidas no mês 1 e decisões baseadas em dado de venda.
+## Planos mensais
 
-## Fundador
+Todos os planos incluem agente de IA no WhatsApp, CRM comercial e painel de resultados. Cadastre atendentes e vendedores ilimitados e defina níveis de acesso sem custo por usuário.
 
-- Oruam Estevão: fundador da Acelera Lead, Head de Marketing e Vendas de uma rede de academias em expansão, com atuação em contabilidade e consultoria tributária (lê DRE, margem e precificação, não só métrica de anúncio). Mais de 200 treinamentos ministrados para equipes. Criador da plataforma Acelera Lead.
+- Essencial por R$ 199/mês. 1 unidade, 1 número de WhatsApp. 3.000 respostas de IA por mês. CRM comercial com funil simples e fixo. Histórico e transferência para um atendente. Meta Ads só para acompanhar resultados no painel. Você configura o sistema no app, passo a passo, sem taxa de implantação.
+- Equipe por R$ 299/mês. Até 2 unidades, 2 números de WhatsApp. Respostas de IA ilimitadas no atendimento receptivo. CRM com funis editáveis e tarefas. Consulta de CEP. Biblioteca de anúncios e criativos. Criador de campanhas Meta com IA.
+- Premium por R$ 699/mês. Unidades ilimitadas, 5 números de WhatsApp. Tudo do Equipe, incluindo IA ilimitada no atendimento receptivo. Gestor de IA e saldo de anúncios. Gestão e agendamento no Instagram. Conversões por UTM e integrações. Consulta de CPF com créditos à parte. Cada número adicional de WhatsApp custa R$ 69 por mês.
 
-## Links
+No Essencial, você pode mover os clientes entre as etapas de um funil simples e fixo. Para editar as etapas, escolha o Equipe ou o Premium. A IA ilimitada cobre conversas iniciadas pelo cliente. Campanhas de disparo e prospecção ficam de fora.
 
-- [Site e planos](https://aceleralead.com/)
-- [Instagram da Acelera Lead](https://www.instagram.com/aceleralead/)
-- [Instagram de Oruam Estevão](https://www.instagram.com/oruamestevao/)
-- [Pedir diagnóstico do comercial](https://responda.aceleralead.com/)
-- [Criar conta na plataforma (7 dias grátis)](https://app.aceleralead.com/signup)
+Mídia, gestão de tráfego, consultoria, consultas de CPF e projetos personalizados são cobrados à parte.
+
+Site https://aceleralead.com/
+Contato https://responda.aceleralead.com/
+Painel https://app.aceleralead.com/

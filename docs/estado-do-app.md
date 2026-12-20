@@ -1,8 +1,14 @@
 # Estado do site da Acelera Lead
 
-Site institucional da Acelera Lead (consultoria de marketing e vendas e tráfego pago com IA), publicado no domínio `aceleralead.com`. É uma página estática: `index.html`, imagens em `assets/` e o arquivo `CNAME`. Este documento acompanha o repositório `oruamestevao/landingpage-aceleralead`, branch `main`.
+Site institucional da Acelera Lead (sistema operacional para negócios locais), publicado no domínio `aceleralead.com`. É uma página estática: `index.html`, imagens em `assets/` e o arquivo `CNAME`. Este documento acompanha o repositório `oruamestevao/landingpage-aceleralead`, branch `main`.
 
 > Este repositório é **público**. Não registre aqui dados de clientes, valores negociados, chaves ou qualquer informação interna.
+
+## Reposicionamento para 2027 · 19/12/2026
+
+Sobre a base 5fb341d, a página passa a destacar agentes no WhatsApp, CRM e criação de anúncios. Consultoria, tráfego e desenvolvimento são serviços separados. Os exemplos interativos são ilustrativos. A retomada automática está em implantação. Google Ads no painel e Perfil da Empresa são futuros. Em #planos, os três cartões aparecem lado a lado no computador e empilhados no celular. “Saiba mais” expande a comparação de recursos, com ✓ verde para itens incluídos e × vermelho para os demais. Os asteriscos remetem às condições no rodapé. Os cartões acompanham o tema claro ou escuro do site com destaques em azul. O Premium lista os benefícios com marcas verdes e informa o preço de R$ 69 mensais por número adicional, sem simulador. Os botões encaminham ao Responda, sem contratação automática. No Essencial, o cliente faz a própria configuração no app, sem taxa de implantação. O Essencial inclui CRM com um funil fixo e 3.000 respostas mensais. A edição de funis, a consulta de CEP, o criador de anúncios e as respostas ilimitadas no receptivo começam no Equipe. O Premium inclui cinco números, com adicionais pagos e unidades ilimitadas. Manter o texto visível, JSON-LD e llms.txt alinhados. A alteração comercial não modifica permissões ou cobranças do app. Antes da ativação, validar limites e acessos no app, o formulário e as prévias sociais.
+
+A seção `#sob-medida` apresenta agentes e software de IA com preço a combinar, separados dos planos de assinatura. O botão encaminha ao Responda com `data-placement="ia-sob-medida"`. Validar a origem após publicação.
 
 ## Aparência
 
@@ -20,7 +26,7 @@ Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf691
 
 - Reposicionamento do site para Consultoria de Marketing e Vendas + Tráfego, com destaque para o parcelado no preço da consultoria (15/11/2026). [PR #10](https://github.com/oruamestevao/landingpage-aceleralead/pull/10) · [PR #11](https://github.com/oruamestevao/landingpage-aceleralead/pull/11)
 - Chamadas para o formulário público `responda.aceleralead.com`, que carrega o script de rastreamento das campanhas. O formulário e o rastreamento são mantidos no repositório do app (`app.aceleralead`, pasta `deployment/responda`).
-- Link de cadastro para `app.aceleralead.com/signup`.
+- Entrada pelo painel em `app.aceleralead.com`.
 - Histórico anterior: rebranding com hero em conversa de WhatsApp e teste grátis de 7 dias (PRs #8 e #9), fase de SaaS de autoatendimento (20/09) e seções de planos, clientes e plataformas (PRs #2 a #7).
 
 ## Integrações e produção
@@ -35,11 +41,11 @@ Revisão de 28/11/2026. O commit de código examinado foi `1eb7c90561f87e32cf691
 
 **Última evidência de produção localizada.** Nenhuma registrada no repositório.
 
-**Pendência prioritária.** Confirmar no ar que o site publicado corresponde ao commit `1eb7c90` e que os botões levam ao formulário com os parâmetros de campanha preservados (enviar um teste a partir de um link com UTMs e conferir a origem no CRM). Registrar aqui a data e o resultado.
+**Pendência prioritária.** Confirmar no ar que o site publicado corresponde à versão aprovada e que os botões levam ao formulário com os parâmetros de campanha preservados (enviar um teste a partir de um link com UTMs e conferir a origem no CRM). Registrar aqui a data e o resultado.
 
 ## Parceria Hostinger
 
-Os selos oficiais em SVG no início e no rodapé levam a `#hostinger`. A seção explica domínio, hospedagem e VPS, identifica a indicação comercial e oferece cópia do cupom. O destino do link enviado e o cupom coincidem em `ORUESTEVAO20`, embora o texto visível do link enviado indique outro código. Mantivemos o destino original. Confirmar a atribuição da indicação e os planos elegíveis na Hostinger. Após a publicação, verificar a seção em `https://aceleralead.com/#hostinger`.
+O selo oficial em SVG no rodapé leva a `#hostinger`. A seção explica domínio, hospedagem e VPS, identifica a indicação comercial e oferece cópia do cupom. O destino do link enviado e o cupom coincidem em `ORUESTEVAO20`, embora o texto visível do link enviado indique outro código. Mantivemos o destino original. Confirmar a atribuição da indicação e os planos elegíveis na Hostinger. Após a publicação, verificar a seção em `https://aceleralead.com/#hostinger`.
 
 ## SEO e busca por IA (GEO)
 
@@ -48,7 +54,7 @@ Implementado em 16/12/2026:
 - `robots.txt` liberando todos os robôs, inclusive os de IA (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended), e apontando o sitemap.
 - `sitemap.xml` com a página inicial. Atualizar o `lastmod` quando o conteúdo mudar.
 - `llms.txt`: resumo factual do negócio, dos serviços e dos preços para assistentes de IA. **Manter em sincronia com os preços e serviços do `index.html`.**
-- No `<head>`: `canonical`, meta `robots` com prévia de imagem grande e dados estruturados JSON-LD (`ProfessionalService`, `Person`, `Service` da consultoria, `SoftwareApplication` com os planos Basic/Standard/Premium, `WebSite`, `WebPage` e `FAQPage`). **Ao mudar preço, plano ou FAQ na página, mudar também no JSON-LD.**
+- No `<head>`: `canonical`, meta `robots` com prévia de imagem grande e dados estruturados JSON-LD (`ProfessionalService`, `Person`, `Service` da consultoria, `SoftwareApplication` com a proposta de planos por unidade, `WebSite`, `WebPage` e `FAQPage`). **Ao mudar preço, plano ou FAQ na página, mudar também no JSON-LD.**
 - Itens que estão nas seções ocultas (Mentoria ACL, números de resultado, "três passos") ficaram fora dos dados estruturados e do `llms.txt` de propósito.
 
 - **IndexNow**: o arquivo `495a6ce666d2ab8312e47f98d28356c7.txt` na raiz é a chave do IndexNow. Ela é pública por definição do protocolo: o arquivo precisa ficar acessível para o Bing confirmar a posse do site. O workflow `.github/workflows/indexnow.yml` roda a cada push na `main` que mexe em conteúdo publicado: espera a Hostinger publicar e envia as URLs do `sitemap.xml` para `api.indexnow.org` (Bing, Yandex, Naver e outros). Também dá para rodar à mão em Actions → IndexNow → Run workflow. **Não apagar nem renomear o arquivo da chave.** Ao criar páginas novas, incluí-las no `sitemap.xml` para que sejam enviadas.
